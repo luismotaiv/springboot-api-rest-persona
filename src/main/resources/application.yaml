@@ -1,0 +1,17 @@
+#CONVENCION 2, 4, 6 ETC... ESPACIOS...
+spring:
+  application:
+     name: spring-boot-api-rest-persona
+  datasource:
+     driver-class-name: oracle.jdbc.driver.OracleDriver
+     url: jdbc:oracle:thin:@localhost:1521:orcl
+     username: system
+     password: Atom007x
+  jpa:
+     hibernate:
+        ddl-auto: update
+     properties:
+        hibernate.dialect: org.hibernate.dialect.OracleDialect
+     show-sql: true
+server:
+   port: 7575
